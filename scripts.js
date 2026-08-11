@@ -20,13 +20,13 @@ const searchButton = document.getElementById("search-button");
 
 function search() {
     console.log(searchInput.value);
-    for (let i = 0; i < contacts.length; i++) {
-        if (contacts[i].name.toLowerCase() === searchInput.value.toLowerCase()) {
-            searchResults.innerHTML = `Name: ${contacts[i].name} <br> Tel: ${contacts[i].tel}`;
+    for (const contact of contacts) {
+        if (contact.name.toLowerCase() === searchInput.value.toLowerCase()) {
+            searchResults.innerHTML = `Name: ${contact.name} <br> Tel: ${contact.tel}`;
            
              return;
         } 
-         console.log(contacts[i].name === searchInput.value);
+         console.log(contact.name === searchInput.value);
         
         
     } searchResults.innerHTML ="Contato Não <br> encontrado"
